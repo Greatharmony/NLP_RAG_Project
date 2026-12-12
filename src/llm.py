@@ -7,7 +7,7 @@ import time
 
 import pandas as pd
 Model = "solar-mini4-260922" 
-max_tokens = 2048
+max_tokens = 4096
 temperature = 0
 REASONING_EFFORT = "none"
 agentic_limit = 5
