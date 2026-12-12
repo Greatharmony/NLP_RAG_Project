@@ -10,7 +10,7 @@ The final system (experiment name **X2**) keeps the team's E03 pipeline for the 
 replaces the LLM relevance judge with a call-free evidence check and spends the saved calls on **choice shuffling**:
 the question is answered three times with the options in different orders and the answers are combined by majority vote.
 
-![Final pipeline](docs/pipeline.png)
+![Final pipeline](pipeline.png)
 
 ## Large files (cloud)
 
