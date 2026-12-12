@@ -88,7 +88,7 @@ once in the original order.
 | Source | Used for | Raw files |
 |---|---|---|
 | Ewha regulations `ewha.pdf` (course-provided) | `indexes/ewha_table` ([auto] chunks; article-level, grade table repaired) | [data](https://drive.google.com/drive/folders/1ptNeLjHsCPN6DsLN715oBtAky0tUbyJ5?usp=drive_link) and the submission ZIP |
-| English Wikipedia, designated API `https://en.wikipedia.org/w/api.php` | `indexes/mmlu` ([auto] chunks of 500 characters with 150 overlap) | [wiki_documents.jsonl](https://drive.google.com/drive/folders/1ptNeLjHsCPN6DsLN715oBtAky0tUbyJ5?usp=drive_link) |
+| English Wikipedia, designated API `https://en.wikipedia.org/w/api.php` | `indexes/mmlu` ([auto] chunks of 500 characters with 150 overlap,full article text) | [wiki_documents.jsonl](https://drive.google.com/drive/folders/1ptNeLjHsCPN6DsLN715oBtAky0tUbyJ5?usp=drive_link) |
 
 - `wiki_documents.jsonl` holds the saved Wikipedia API results actually used, before chunking and embedding:
   [auto] records, [auto] distinct pages, [auto] search keywords over [auto] fields (keywords: `src/keywords.json`).
@@ -111,7 +111,7 @@ src/
   retriever.py             routing (Korean / MMLU), index loading, embedding, retrieval  
   retrieval.py             all-options query, near-duplicate removal                       
   reranker.py              imported by retrieval.py (the LLM reranker is not called by X2) 
-  pipeline.py 
+  pipeline.py              school-route retrieval (get_final_context)
   reading.py               prompts: regulation_v1, base, stepwise_v2                       
   cross_reference.py       one-hop article cross references                                 
   exp_methods.py           evidence margin, choice shuffling, majority vote               
