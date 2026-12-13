@@ -126,6 +126,7 @@ data/                      download (see Large files) — included in the submis
 | Question set | Overall | Regulations | MMLU |
 |---|---|---|---|
 | `test_samples.csv` (25 questions) | 21.5 / 25 (86.0%) | 11.0 / 12 | 10.5 / 13 |
+| Team development set (413 questions) | 287.0 / 413 (69.5%) | 144.5 / 150 (96.3%) | 142.5 / 263 (54.2%) |
 
 ## Rebuilding the indexes (optional, uses the embedding API)
 
